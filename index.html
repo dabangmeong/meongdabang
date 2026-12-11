@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAF9F6">
+  <meta name="description" content="멍다방 — 잠시, 나를 위한 시간.">
+  <title>멍다방</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/font.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/font.css"></noscript>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="header">
+      <div class="header-inner">
+        <button class="icon-btn back-btn" id="backBtn" type="button" aria-label="뒤로 가기" hidden></button>
+        <p class="brand" id="brand">멍다방<span class="dot">.</span></p>
+        <button class="icon-btn" id="myBtn" type="button" aria-label="나의 다방"></button>
+      </div>
+    </header>
+
+    <main class="main" id="main" tabindex="-1">
+      <div id="view" class="view"></div>
+    </main>
+
+    <nav class="tabbar" aria-label="하단 메뉴">
+      <ul>
+        <li><button class="tab" type="button" data-tab="home"></button></li>
+        <li><button class="tab" type="button" data-tab="menu"></button></li>
+        <li><button class="tab" type="button" data-tab="my"></button></li>
+      </ul>
+    </nav>
+  </div>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+  <dialog id="dlg" class="dlg"></dialog>
+
+  <script src="data/resources.js"></script>
+  <script src="data/content.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/recommend.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
